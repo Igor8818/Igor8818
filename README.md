@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner_v4.jpg" alt="Igor Sena Hagge — Software Engineer (Full-Stack, Mobile & AI)" width="100%" />
+  <img src="assets/banner_v4.jpg" alt="Igor Sena Hagge — Software Engineer (Back-end Java/Spring Boot & Android Kotlin)" width="100%" />
   <br/><br/>
   <p>
     <a href="#-sobre-mim--about-me"><b>Sobre mim</b></a> &nbsp;&bull;&nbsp;
@@ -16,20 +16,21 @@
     <a href="mailto:igor.senna2@hotmail.com">
       <img src="https://img.shields.io/badge/Email-igor.senna2%40hotmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <img src="https://img.shields.io/badge/Automated_Tests-349_Passing_in_CI-1B5E20?style=for-the-badge&logo=githubactions&logoColor=white" alt="349 Automated Tests in CI" />
+    <img src="https://img.shields.io/badge/Automated_Tests-370_Passing_in_CI-1B5E20?style=for-the-badge&logo=githubactions&logoColor=white" alt="370 Automated Tests in CI" />
   </p>
 </div>
 
 <details>
-  <summary>🇺🇸 <b>Read in English — Executive Summary for Tech Recruiters &amp; Engineering Teams (349 Automated Tests)</b></summary>
+  <summary>🇺🇸 <b>Read in English — Executive Summary for Tech Recruiters &amp; Engineering Teams (370 Automated Tests)</b></summary>
   <br/>
   <p>
-    <b>Software Engineer (Back-end Java/Spring Boot &amp; Mobile Kotlin/React Native)</b> building production systems for applied agricultural research at <b>CEPEC/CEPLAC</b> and commercial web deliveries. Experienced across <b>Enterprise REST APIs (Java 21, Spring Boot 3, PostgreSQL 16, Flyway, JWT/RBAC, Docker)</b>, <b>Offline-First Mobile Apps (Kotlin / Jetpack Compose MVVM &amp; React Native / SQLite)</b>, and <b>Applied AI (On-Device TFLite / YOLO &amp; Deterministic LLM Guardrails)</b> backed by <b>349 automated tests in GitHub Actions CI</b>.
+    <b>Software Engineer specialized in Back-end (Java 21 / Spring Boot 3) &amp; Native Android (Kotlin / Jetpack Compose MVVM)</b>, with complementary Full-Stack delivery (<b>React / TypeScript</b>, <b>React Native / SQLite</b>) and <b>Applied Edge AI (On-Device TFLite / YOLO &amp; Deterministic LLM Guardrails)</b>. Building production research systems at <b>CEPEC/CEPLAC</b> and live commercial web products backed by <b>370 automated tests in GitHub Actions CI</b>.
   </p>
   <ul>
-    <li><b>Full-Stack Cloud, Mobile &amp; Guardrailed AI:</b> Built <a href="https://github.com/Igor8818/focuslift">FocusLift</a> (Java 21 Virtual Threads + Spring Boot 3.4 + PostgreSQL 16 + React Native Offline-First SQLite, ACWR fatigue/injury engine, multi-turn AI Coach 2.0, deterministic Java anti-hallucination guardrail, rate limiting, and 5-language i18n — <b>99 automated tests in CI</b>: 24 JUnit 5 + 75 Vitest).</li>
-    <li><b>Enterprise REST APIs &amp; Distributed Sync:</b> Architected <a href="https://github.com/Igor8818/CacauSync">CacauSync</a> (Java 21 + Spring Boot 3.3 + JWT/RBAC + Flyway + React 18 SPA — <b>61 JUnit 5 tests</b>) with idempotent batch synchronization over HTTP and automated USB ADB tunnels, paired with native Android Edge AI clients (<a href="https://github.com/Igor8818/cacao-forecast-ai">CacaoForecastAI</a> — <b>50 tests</b>, <a href="https://github.com/Igor8818/BreedAI">BreedAI</a> — <b>85 tests</b> &amp; <a href="https://github.com/Igor8818/CacauApp">CacauApp</a> — <b>54 tests</b>).</li>
-    <li><b>Live Commercial Web Deliveries:</b> Shipped 3 custom responsive web applications for real clients with automated CI/CD on Vercel, Netlify &amp; GitHub Pages (<a href="https://proftalesalmeida.com/">Prof. Tales Almeida</a>, <a href="https://claudiafontesenfermagem.vercel.app">Cláudia Fontes Clinic</a>, and <a href="https://igor8818.github.io/BeatrizTeixeira/">Beatriz Figueiredo Law</a>).</li>
+    <li><b>Enterprise REST APIs &amp; Distributed Sync:</b> Architected <a href="https://github.com/Igor8818/CacauSync">CacauSync</a> (Java 21 + Spring Boot 3.3 + PostgreSQL 16 + Flyway + JWT/RBAC + React 18 SPA — <b>61 JUnit 5 tests</b>) with strictly idempotent batch sync over HTTP and USB ADB tunnels.</li>
+    <li><b>Native Android Offline-First &amp; Edge AI Suite:</b> Built 3 modular Jetpack Compose MVVM field apps running on-device TFLite/YOLO pipelines with automated unit suites: <a href="https://github.com/Igor8818/BreedAI">BreedAI</a> (<b>87 tests</b>), <a href="https://github.com/Igor8818/cacao-forecast-ai">CacauForecast IA</a> (<b>57 tests</b>), and <a href="https://github.com/Igor8818/CacauApp">CacauApp</a> (<b>54 tests</b>).</li>
+    <li><b>Full-Stack Cloud, Mobile &amp; Guardrailed AI:</b> Built <a href="https://github.com/Igor8818/focuslift">FocusLift</a> (Java 21 Virtual Threads + Spring Boot 3.4 + PostgreSQL 16 + React Native Offline-First SQLite, ACWR fatigue engine, AI Coach 2.0 with deterministic Java guardrails, 5-language i18n — <b>99 CI tests</b>: 24 JUnit 5 + 75 Vitest).</li>
+    <li><b>Offline PWA, DevTools &amp; Live Commercial Web:</b> Shipped <a href="https://github.com/Igor8818/monoliaseFAQ">Monilíase em Alerta</a> (React 19 + TypeScript + Vite PWA + Capacitor 7 — <b>12 Vitest tests</b>), <a href="https://github.com/Igor8818/youtrace-mcp">YouTrace MCP</a>, and 3 production client sites (<a href="https://proftalesalmeida.com/">Prof. Tales Almeida</a>, <a href="https://claudiafontesenfermagem.vercel.app">Cláudia Fontes Clinic</a>, <a href="https://igor8818.github.io/BeatrizTeixeira/">Beatriz Figueiredo Law</a>).</li>
   </ul>
 </details>
 
@@ -37,10 +38,10 @@
 
 ## 👨‍💻 Sobre mim | About Me
 
-🇧🇷 **Engenheiro de Software (Back-end Java/Spring Boot & Mobile Kotlin/React Native)** com atuação em sistemas de pesquisa aplicada no **CEPEC/CEPLAC** (Centro de Pesquisas do Cacau) e entregas comerciais em produção.
-Construo **APIs REST corporativas (Java 21, Spring Boot 3, PostgreSQL 16, Flyway, JWT/RBAC, Docker)** integradas a **aplicativos móveis 100% Offline-First**, **Visão Computacional On-Device (TensorFlow Lite / YOLO)** e **pipelines automatizados com 349 testes em CI**.
+🇧🇷 **Engenheiro de Software com foco principal em Back-end (Java 21 / Spring Boot 3) e Android Nativo (Kotlin / Jetpack Compose MVVM)**, atuando no **CEPEC/CEPLAC** (Centro de Pesquisas do Cacau) e em entregas comerciais em produção — com base complementar em **Full-Stack Web/Mobile (React, TypeScript, React Native)** e **IA Aplicada (Edge TFLite/YOLO e Guardrails determinísticos)**.
+Construo **APIs REST corporativas (PostgreSQL 16, Flyway, JWT/RBAC, Docker)** integradas a **aplicativos 100% Offline-First** e **pipelines com 370 testes automatizados em CI**.
 
-🇺🇸 **Software Engineer** delivering end-to-end systems from **stateless Java 21 / Spring Boot 3 REST APIs** to **Offline-First Android (Kotlin/Jetpack Compose MVVM)** and **React Native** clients with on-device Edge AI and deterministic LLM guardrails.
+🇺🇸 **Software Engineer focused on Back-end (Java 21 / Spring Boot 3) & Native Android (Kotlin / Jetpack Compose MVVM)**, with complementary Full-Stack (**React / TypeScript**, **React Native / SQLite**) and **Applied Edge AI** experience — backed by **370 automated tests across CI pipelines**.
 
 ---
 
@@ -70,14 +71,14 @@ Construo **APIs REST corporativas (Java 21, Spring Boot 3, PostgreSQL 16, Flyway
           <img src="assets/demo_breedai_mobile.jpg" width="100%" alt="BreedAI — Android Nativo Kotlin 2.0 MVVM & Universal Edge AI Engine" />
         </a>
         <br/>
-        <sub><b>🧬 BreedAI &amp; Mobile Suite</b> — Kotlin 2.0 + Compose MVVM + Universal TFLite Runtime + Parser .XLSX Nativo</sub>
+        <sub><b>🧬 Suite Android Edge AI</b> — BreedAI, CacauForecast IA &amp; CacauApp (Kotlin 2.0 + Compose MVVM + TFLite)</sub>
       </td>
       <td align="center" width="50%">
-        <a href="#-entregas-comerciais-em-produção--live-commercial-projects">
+        <a href="#-aplicações-web-pwa--ferramentas--live-web-pwa--devtools">
           <img src="assets/demo_web_production.jpg" width="100%" alt="Web Apps in Production — React, Vite, Tailwind CSS, Vercel & Netlify" />
         </a>
         <br/>
-        <sub><b>🌐 Web em Produção</b> — 3 Aplicações Comerciais no Ar (React, Vite, Tailwind CSS, Vercel &amp; Netlify)</sub>
+        <sub><b>🌐 Web &amp; PWA em Produção</b> — Aplicações Comerciais &amp; Campo Offline (React, Vite, Tailwind, Vercel, Netlify)</sub>
       </td>
     </tr>
   </table>
@@ -87,19 +88,28 @@ Construo **APIs REST corporativas (Java 21, Spring Boot 3, PostgreSQL 16, Flyway
 
 ## 🏆 Sistemas em Destaque | Flagship Systems
 
-### 1. Sistemas Principais — Back-end, Full-Stack, Mobile & IA (**349 Testes Automatizados**)
+### 1. Sistemas Principais — Back-end, Mobile & Edge AI (**358 Testes em CI**)
 
-| Sistema | Problema Real & Arquitetura | Stack & Prova de Qualidade |
+| Sistema | Arquitetura & Impacto | Stack & Prova de Qualidade |
 | :--- | :--- | :--- |
-| **[⚡ CacauSync API](https://github.com/Igor8818/CacauSync)**<br/>*Enterprise Back-end & React 18 SPA* | Plataforma corporativa em **Java 21 + Spring Boot 3.3** e **React 18 + TypeScript** para auditoria de ensaios genéticos no CEPEC/CEPLAC (940+ plantas / 104 clones). Inclui ingestão nativa de planilhas (`.xlsx` Apache POI / `.csv` RFC 4180), **sincronização em lote estritamente idempotente** (HTTP e túnel automático **USB ADB** dual-package), **Spring Security JWT (RBAC)**, erros **RFC 7807 (`ProblemDetail`)**, **PostgreSQL 16 + Flyway** e revisão vetorial em **HTML5 Canvas**. | `Java 21` `Spring Boot 3.3` `PostgreSQL 16` `Flyway` `JWT / RBAC` `React 18` `TypeScript` `Docker` **`61 Testes JUnit 5`** `CI` |
-| **[🏋️ FocusLift](https://github.com/Igor8818/focuslift)**<br/>*Full-Stack Cloud, Mobile & AI Coach* | Plataforma completa de progressão de treinos em **5 idiomas (`PT/EN/ES/DE/FR`, `kg/lbs`)** com APK publicado. Conecta app **100% Offline-First (SQLite reativo)** a API **Java 21 (Virtual Threads) + Spring Boot 3.4** com sincronização bidirecional via *tombstones*, autenticação JWT, rate limiting, observabilidade Actuator, **motor ACWR de fadiga/lesão** e **AI Coach 2.0 multi-turno (Gemini 2.5 Flash)** blindado por guardrail determinístico em Java (`ProgressionMathEngine`). | `Java 21` `Spring Boot 3.4` `PostgreSQL 16` `React Native` `Expo` `TypeScript` `SQLite` `Docker` **`99 Testes CI`** `(24 JUnit 5 + 75 Vitest)` |
-| **[🍫 CacaoForecastAI](https://github.com/Igor8818/cacao-forecast-ai)**<br/>*Android Offline-First, Room & Harvest Forecasting* | Aplicativo Android nativo (**Kotlin 2.0 + Compose Material 3 + Room SQLite**) para previsão de safra (`@`), monitoramento fitossanitário e alerta quarentenário de **Monilíase** em campo. Opera pipeline duplo YOLO/TFLite com buffer `640x640` compartilhado, persistência atômica `1..NPF` anti-crash com *snapshot* histórico imutável, curva cumulativa `Estimada vs. Real (@)`, **PDF multi-página nativo** para WhatsApp e backup `.db` com `wal_checkpoint` e rollback automático. | `Kotlin 2.0` `Compose M3` `Room SQLite` `CameraX` `TFLite / XNNPACK` `PdfDocument` **`50 Testes Unitários`** `CI` |
-| **[🧬 BreedAI](https://github.com/Igor8818/BreedAI)**<br/>*Android Open-Source MVVM & Universal Edge AI* | Plataforma Android nativa (`com.igor.breedai`, arquitetura **MVVM com `BreedAIViewModel` + `StateFlow`** e build **R8/ProGuard** para Google Play). Executa **runtime Universal YOLO/SSD** em tempo real (`[1,C,N]`, `End2End NMS [1,N,6]`, `EfficientDet 2-out`, `INT8`/`UINT8`/`FLOAT32`, metadados Ultralytics), **parser streaming nativo de Excel (`.xlsx` via ZIP + SAX)**, conversão de rendimento comercial (`@`/kg/sc/cx), ranking por tratamento e exportação de pacote ZIP via *streaming*. | `Kotlin 2.0` `Jetpack Compose` `MVVM / StateFlow` `CameraX` `TensorFlow Lite` `MIT License` **`85 Testes Unitários`** `CI` |
-| **[📱 CacauApp](https://github.com/Igor8818/CacauApp)**<br/>*Android Offline-First MVVM & Dual-Model CV* | Aplicativo Android nativo (`br.gov.ceplac.cepec.cacauapp`, arquitetura **MVVM com `CacauViewModel` + `StateFlow`**, build **R8/ProGuard**) utilizado em campo sem internet para contagem biométrica e diagnóstico fitossanitário do cacaueiro. Executa **pipeline duplo YOLOv8** (GPU Delegate + XNNPACK), pré-processamento por **Letterbox (`640x640`)** com *snap* geométrico pós-captura (*Human-in-the-Loop*), persistência atômica (`AtomicFile`), exportação ZIP via *streaming*, rendimento clonal (`@/ha`) e ponte HTTP `/24` + USB ADB para sync em 1 clique com o CacauSync. | `Kotlin 2.0` `Jetpack Compose` `MVVM / StateFlow` `CameraX` `TensorFlow Lite` `YOLOv8` `OkHttp` **`54 Testes Unitários`** `CI` |
+| **[⚡ CacauSync API](https://github.com/Igor8818/CacauSync)**<br/>*Enterprise Back-end & React 18 SPA* | Plataforma corporativa para auditoria de ensaios genéticos no CEPEC/CEPLAC (940+ plantas / 104 clones).<ul><li>Ingestão nativa de planilhas (`.xlsx` Apache POI / `.csv` RFC 4180) e revisão vetorial em HTML5 Canvas.</li><li>Sync em lote estritamente idempotente via HTTP e túnel automático **USB ADB** dual-package.</li><li>Segurança stateless **JWT (RBAC)**, erros **RFC 7807**, PostgreSQL 16 + Flyway e Docker.</li></ul> | `Java 21` `Spring Boot 3.3` `PostgreSQL 16` `Flyway` `JWT / RBAC` `React 18` `TypeScript` `Docker` **`61 Testes JUnit 5`** `CI` |
+| **[🏋️ FocusLift](https://github.com/Igor8818/focuslift)**<br/>*Full-Stack Cloud, Mobile & AI Coach* | Plataforma de progressão de treinos em **5 idiomas (`PT/EN/ES/DE/FR`, `kg/lbs`)** com APK publicado.<ul><li>App **100% Offline-First (SQLite reativo)** conectado à API Java 21 (Virtual Threads) + Spring Boot 3.4.</li><li>Reconciliação bidirecional por *tombstones*, JWT, rate limiting e Actuator.</li><li>Motor ACWR de fadiga/lesão + **AI Coach 2.0 (Gemini 2.5 Flash)** com guardrail matemático em Java.</li></ul> | `Java 21` `Spring Boot 3.4` `PostgreSQL 16` `React Native` `Expo` `TypeScript` `SQLite` `Docker` **`99 Testes CI`** `(24 JUnit 5 + 75 Vitest)` |
+| **[🍫 CacauForecast IA](https://github.com/Igor8818/cacao-forecast-ai)**<br/>*Android Offline-First, Room & Forecasting* | Aplicativo Android nativo para previsão de safra (`@`), monitoramento fitossanitário e alerta de **Monilíase**.<ul><li>Pipeline duplo YOLO/TFLite com buffer `640x640` compartilhado e aceleração XNNPACK.</li><li>Persistência atômica `1..NPF` em Room SQLite com *snapshot* histórico imutável e backup `.db` (`wal_checkpoint`).</li><li>Dashboard intuitivo para o campo, curva `Estimada vs. Real (@)` e **PDF multi-página** nativo.</li></ul> | `Kotlin 2.0` `Compose M3` `Room SQLite` `CameraX` `TFLite / XNNPACK` `PdfDocument` `MIT License` **`57 Testes Unitários`** `CI` |
+| **[🧬 BreedAI](https://github.com/Igor8818/BreedAI)**<br/>*Android Open-Source MVVM & Universal Edge AI* | Plataforma Android nativa (`com.igor.breedai`, **MVVM com `StateFlow`** e build **R8/ProGuard**) para pesquisa agrícola.<ul><li>Runtime **Universal YOLO/SSD** (`[1,C,N]`, `End2End NMS`, `EfficientDet`, `INT8`/`FLOAT32`, metadados Ultralytics).</li><li>Parser *streaming* nativo de Excel (`.xlsx` via ZIP + SAX) sem overhead de POI no dispositivo.</li><li>Conversão de rendimento comercial (`@`/kg/sc/cx), ranking clonal e exportação ZIP via *streaming*.</li></ul> | `Kotlin 2.0` `Jetpack Compose` `MVVM / StateFlow` `CameraX` `TensorFlow Lite` `MIT License` **`87 Testes Unitários`** `CI` |
+| **[📱 CacauApp](https://github.com/Igor8818/CacauApp)**<br/>*Android Offline-First MVVM & Dual-Model CV* | App Android nativo (`br.gov.ceplac.cepec.cacauapp`, **MVVM** e **R8/ProGuard**) para biometria e diagnóstico em campo.<ul><li>Pipeline duplo YOLOv8 (GPU Delegate / XNNPACK) com **Letterbox (`640x640`)** e *snap* geométrico pós-captura.</li><li>Persistência atômica (`AtomicFile`) anti-crash, rendimento clonal (`@/ha`) e exportação ZIP em *streaming*.</li><li>Ponte HTTP `/24` + USB ADB para sincronização em 1 clique com o servidor CacauSync.</li></ul> | `Kotlin 2.0` `Jetpack Compose` `MVVM / StateFlow` `CameraX` `TensorFlow Lite` `YOLOv8` `OkHttp` **`54 Testes Unitários`** `CI` |
 
 ---
 
-## 🌐 Entregas Comerciais em Produção | Live Commercial Projects
+## 🌐 Aplicações Web, PWA & Ferramentas | Live Web, PWA & DevTools
+
+### 2. PWA Offline / Capacitor & Ferramenta MCP (**+12 Testes em CI**)
+
+* **[🚨 Monilíase em Alerta (`monoliaseFAQ`)](https://github.com/Igor8818/monoliaseFAQ)** — *PWA Offline + Android Híbrido (Capacitor 7)*  
+  Guia interativo de vigilância quarentenária e FAQ técnico da Monilíase do cacaueiro para uso offline em campo com build web e ponte nativa Android via Capacitor. (`React 19` &bull; `TypeScript` &bull; `Vite PWA` &bull; `Capacitor 7` &bull; **`12 Testes Vitest`** &bull; `MIT License`)
+* **[🔍 YouTrace MCP](https://github.com/Igor8818/youtrace-mcp)** ([Live Docs / Pages](https://igor8818.github.io/youtrace-mcp/)) — *Developer Tools / Model Context Protocol*  
+  Implementação e documentação técnica publicada em fluxo de integração com MCP. (`MCP` &bull; `GitHub Pages`)
+
+### 3. Entregas Comerciais em Produção | Live Commercial Projects
 
 * **[⚖️ Prof. Tales Almeida](https://proftalesalmeida.com/)** ([Repositório](https://github.com/Igor8818/tales)) — *Em produção*  
   SPA institucional e acervo acadêmico em tema escuro com animações fluidas e pipeline automatizado de build e deploy contínuo. (`React` &bull; `Vite` &bull; `JavaScript` &bull; `CSS3` &bull; `GitHub Actions` &bull; `Netlify`)
@@ -112,11 +122,11 @@ Construo **APIs REST corporativas (Java 21, Spring Boot 3, PostgreSQL 16, Flyway
 
 ## 🧠 Engenharia & Qualidade
 
-* **Arquitetura Limpa & Contratos Cross-Stack:** Separação em camadas (`Controller` → `Service` → `Repository`), arquitetura **MVVM (`ViewModel` + `StateFlow`)** no Android, especificações formais (`SPEC-000` a `SPEC-003`) e testes de contrato (`MobileContractTest`) entre clientes mobile, CSV RFC 4180 e APIs Spring Boot.
-* **Sistemas Offline-First & Sincronização Distribuída:** Escrita local transacional (`SQLite` e `AtomicFile`), exportação ZIP via *streaming* anti-OOM, chaves de idempotência contra retransmissões em redes instáveis, pareamento de mídia por `SHA-256` e reconciliação bidirecional por *tombstones*.
+* **Arquitetura Limpa & Contratos Cross-Stack:** Separação em camadas (`Controller` → `Service` → `Repository`), arquitetura **MVVM (`ViewModel` + `StateFlow`)** com componentes modularizados no Android, especificações formais (`SPEC-000` a `SPEC-003`) e testes de contrato (`MobileContractTest`) entre clientes mobile, CSV RFC 4180 e APIs Spring Boot.
+* **Sistemas Offline-First & Sincronização Distribuída:** Escrita local transacional (`Room SQLite` e `AtomicFile`), exportação ZIP via *streaming* anti-OOM, chaves de idempotência contra retransmissões em redes instáveis, pareamento de mídia por `SHA-256` e reconciliação bidirecional por *tombstones*.
 * **Segurança Corporativa & Persistência Versionada:** Autenticação *stateless* via Bearer Token **JWT com RBAC** (`Spring Security 6`), respostas padronizadas de erro (`RFC 7807 ProblemDetail`), rate limiting, containers **Docker** e migrações versionadas em **PostgreSQL 16 + Flyway**.
-* **IA Aplicada em Produção (Edge AI & LLM Guardrails):** Inferência *on-device* otimizada (CPU multithread + XNNPACK, reuso de buffers nativos e quantização `INT8`/`FLOAT32`) e integração com LLMs protegida por validação matemática determinística em Java.
-* **Testes Automatizados & CI/CD:** **349 testes automatizados** (`99` FocusLift [24 JUnit 5 + 75 Vitest] + `85` BreedAI + `61` CacauSync + `54` CacauApp + `50` CacaoForecastAI) — **100% dos 5 sistemas principais com pipelines ativos em GitHub Actions CI**.
+* **IA Aplicada em Produção (Edge AI & LLM Guardrails):** Inferência *on-device* otimizada (XNNPACK + multithreading CPU, reuso de buffers nativos e quantização `INT8`/`FLOAT32`) e integração com LLMs protegida por validação matemática determinística em Java.
+* **Testes Automatizados & CI/CD:** **370 testes automatizados** (`99` FocusLift [24 JUnit 5 + 75 Vitest] + `87` BreedAI + `61` CacauSync + `57` CacauForecast IA + `54` CacauApp + `12` Monilíase em Alerta) — com pipelines automatizados em **GitHub Actions CI**.
 
 ---
 
@@ -125,10 +135,10 @@ Construo **APIs REST corporativas (Java 21, Spring Boot 3, PostgreSQL 16, Flyway
 | Área | Tecnologias & Ferramentas |
 | :--- | :--- |
 | **Back-end** | Java 21, Spring Boot 3, Spring Security 6 (JWT / RBAC), Spring Data JPA / Hibernate, REST APIs (RFC 7807 / OpenAPI 3), Apache POI |
-| **Front-end** | React 18, TypeScript, JavaScript (ES6+), Tailwind CSS, Vite, HTML5 Canvas, CSS3 |
-| **Mobile** | Kotlin 2.0, Jetpack Compose (Material 3), MVVM (`ViewModel` + `StateFlow`), CameraX, Coroutines, React Native, Expo, SQLite |
-| **Dados & DevOps** | PostgreSQL 16, SQLite, H2, Flyway Migrations, Docker, Docker Compose, Vercel, Netlify |
-| **IA & Edge Computing** | Python, TensorFlow Lite (On-Device CPU + XNNPACK), YOLO / EfficientDet, Google Gemini API, Deterministic Guardrails |
+| **Mobile** | Kotlin 2.0, Jetpack Compose (Material 3), MVVM (`ViewModel` + `StateFlow`), Room SQLite, CameraX, Coroutines, React Native, Expo, Capacitor 7 |
+| **Front-end & Web** | React 18/19, TypeScript, JavaScript (ES6+), Tailwind CSS, Vite PWA, HTML5 Canvas, CSS3 |
+| **Dados & DevOps** | PostgreSQL 16, SQLite, H2, Flyway Migrations, Docker, Docker Compose, Vercel, Netlify, GitHub Pages |
+| **IA & Edge Computing** | Python, TensorFlow Lite (On-Device CPU + XNNPACK), YOLOv8 / EfficientDet, Google Gemini API, MCP, Deterministic Guardrails |
 | **Testes & CI/CD** | JUnit 5, JUnit 4, Mockito, AssertJ, Vitest, GitHub Actions CI, ProGuard / R8, Maven, Gradle, Git |
 
 ---
